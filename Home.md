@@ -29,7 +29,7 @@
 | 박규빈 | kb829 | Repository
 | 박민진 | parkminjin99 |
 | 최선웅 | escaco95 | 가이드 작성
-| 황정훈 | wjdgns7712 | Organization, Entity & DDL
+| 황정훈 | wjdgns7712 | Organization, Project Base, Entity & DDL
 
 # 코드 내에서 Int 등장 안시키기
 
