@@ -26,7 +26,7 @@
 | :-- | :-- | :--
 | 김태중 | raison95 |
 | 김태형 | taehyung94 |
-| 박규빈 | kb829 | Repository
+| 박규빈 | kb829 | Repository, FE Base
 | 박민진 | parkminjin99 |
 | 최선웅 | escaco95 | 가이드 작성
 | 황정훈 | wjdgns7712 | Organization, Project Base, Entity & DDL
