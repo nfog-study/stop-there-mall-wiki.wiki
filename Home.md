@@ -1,3 +1,12 @@
+# 위키 작성의 목적
+
+> 개발할 때 켜야 할 레퍼런스 페이지 최소화.
+>
+> IDE + WIKI + API_TESTER + STACK_OVERFLOW + YOUTUBE(etc...)
+
+## 우리 최근에 뭘 회의했지? = HACKMD
+## 이거 누구한테 물어봐야 하지? = 참여자 정보
+
 # 지식베이스
 
 ### Follow-Up
