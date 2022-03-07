@@ -34,9 +34,9 @@
 
 ### 소스관리
 
-| 조직 | 깃허브
-| :-- | :--
-| [링크](https://github.com/nfog-study)  | [링크](https://github.com/nfog-study/stop-there-mall)
+| 조직 | 위키 | 소스 관리
+| :-- | :-- | :--
+| [링크](https://github.com/nfog-study)  | [링크](https://github.com/nfog-study/stop-there-mall-wiki/wiki)  | [링크](https://github.com/nfog-study/stop-there-mall)
 
 ### 참여자 정보
 
