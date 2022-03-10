@@ -48,3 +48,44 @@
 | 박민진 | parkminjin99 |
 | 최선웅 | escaco95 | 가이드 작성
 | 황정훈 | wjdgns7712 | Organization, Project Base, Entity & DDL
+
+### 서버
+centos-7.3-64
+
+### 스토리지
+Object Storage
+CDN+
+
+https://www.ncloud.com/intro/architecture/3
+![](https://i.imgur.com/Ea8zzM3.png)
+
+![](https://i.imgur.com/XwQ2CnT.png)
+
+### DBMS
+
+Cloud DB for MySQL
+Cloud DB for Redis
+
+### 엔티티
+
+
+| 담당자 | 엔티티                   |
+|:------ |:------------------------ |
+| 김태중 | 장바구니                 |
+| 김태형 | 주문(Orders,OrderDetail) |
+| 박민진 | 회원                     |
+| 박규빈 | 상품평                   |
+| 최선웅 | 상품                     |
+| 황정훈 | 게시글                   |
+
+### Dao(MyBatis) / Repository(JPA)
+###### uses 엔티티
+
+### Service
+###### uses Dao & Repository
+
+### Controller
+###### uses Service
+
+### 다이어그램
+![](https://i.imgur.com/iodehuR.jpg)
